@@ -3,6 +3,10 @@ All notable changes to this project will be documented in this file.
 This project adheres to [Semantic Versioning](http://semver.org/).
 ---
 
+### 2.3.0
+#### Added
+- Support for the manual normalization of temporal expressions using HeidelTime
+
 ### 2.2.1
 #### Added
 - Support for providing a custom gateway port.

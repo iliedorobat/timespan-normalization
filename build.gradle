@@ -11,6 +11,7 @@ plugins {
 
 repositories {
     mavenLocal()
+    mavenCentral()
     maven {
         url = uri('https://repo.maven.apache.org/maven2/')
     }
@@ -21,10 +22,13 @@ dependencies {
     implementation files('libs/Dublin-Core-Parser-1.2.jar')
     implementation files('libs/LIDO-Parser-1.2.jar')
     implementation('net.sf.py4j:py4j:0.10.9.9')
+    implementation('com.github.heideltime:heideltime:2.2.1')
+    implementation('org.apache.uima:uimaj-core:2.8.1')
+    implementation('edu.stanford.nlp:stanford-corenlp:4.5.7')
 }
 
 group = 'ro.webdata.normalization.timespan'
-version = '2.2.1'
+version = '2.3.0'
 description = 'temporal-normalization'
 java.sourceCompatibility = JavaVersion.VERSION_11
 java.targetCompatibility = JavaVersion.VERSION_11
